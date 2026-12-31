@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>RadiataTools</AssemblyName>
+    <RootNamespace>RadiataTools</RootNamespace>
+    <ApplicationIcon>icono.ico</ApplicationIcon>
+    <Product>Radiata Tools</Product>
+    <AssemblyTitle>Radiata Tools</AssemblyTitle>
+    <Company>alayon-x4</Company>
+    <Authors>alayon-x4 / montblanckstar</Authors>
+    <Copyright>2026 alayonx4</Copyright>
+    <Description>Visor y extractor de modelos, escenarios, imágenes y videos de Radiata Stories (PS2)</Description>
+    <Version>3.5.0</Version>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>es</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+  </ItemGroup>
+</Project>
